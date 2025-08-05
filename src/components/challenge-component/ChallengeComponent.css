@@ -1,0 +1,160 @@
+/* Main content container */
+.main-container {
+  background: transparent;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Columns container */
+.columns-container {
+  display: flex;
+  justify-content: start;
+  gap: 24px;
+  margin-bottom: 30px;
+}
+
+/* Individual column */
+.todo-column {
+  background: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 20px;
+  min-width: 250px;
+  min-height: 300px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.todo-column h2 {
+  margin: 0 0 20px 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+  text-align: center;
+}
+
+/* Todo items */
+.todo-item {
+  background: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  padding: 12px;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.todo-item h3 {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 400;
+  color: #333;
+  flex: 1;
+}
+
+/* Navigation buttons */
+.nav-button {
+  border: none;
+  border-radius: 4px;
+  width: 28px;
+  height: 28px;
+  cursor: pointer;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+}
+
+.nav-button.backward {
+  background: #ff6b6b;
+}
+
+.nav-button.backward:hover {
+  background: #ff5252;
+}
+
+.nav-button.forward {
+  background: #4caf50;
+}
+
+.nav-button.forward:hover {
+  background: #45a049;
+}
+
+.nav-button.forward:disabled {
+  background: #45a049;
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.nav-button.backward:disabled {
+  background: #ff6b6b;
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Add task section */
+.add-task-section {
+  max-width: 345px;
+}
+
+.add-task-form {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.add-task-input {
+  flex: 1;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+}
+
+.add-task-input:focus {
+  border-color: #007bff;
+}
+
+.add-task-button {
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 16px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.add-task-button:hover {
+  background: #0056b3;
+}
+
+.add-task-button:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+/* Responsive design */
+@media (max-width: 1024px) {
+  .main-container {
+    padding: 20px;
+  }
+
+  .columns-container {
+    flex-direction: column;
+  }
+
+  .todo-column {
+    min-width: auto;
+  }
+}
